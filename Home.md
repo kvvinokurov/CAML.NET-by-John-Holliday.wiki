@@ -21,6 +21,7 @@ CAML.NET addresses this problem by providing a rich set of static methods for ea
 
 # Additional Resources
 Blog [http://johnholliday.net](http://johnholliday.net)
+
 Documentation [http://johnholliday.net/download/johnholliday.caml.net.documentation.chm](http://johnholliday.net/download/johnholliday.caml.net.documentation.chm)
 
 # Installation
